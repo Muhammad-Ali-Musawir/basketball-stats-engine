@@ -10,3 +10,5 @@ node_modules/
 import.report
 movies.csv
 viewers.csv
+data/
+*.zip
